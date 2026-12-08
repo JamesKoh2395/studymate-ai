@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate AI - Upload Notes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="upload">
+
+    <header>
+        <div class="brand"><img src="assets/logo.png" alt="logo"> StudyMate AI</div>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="upload.html" class="active">Upload</a>
+            <a href="summary.html">Summary</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="planner.html">Planner</a>
+            <button class="secondary" onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <div class="page">
+        <h2>Upload Notes</h2>
+        <p class="subtitle">Step 1 of 4 - Add the material you want to study.</p>
+
+        <div class="result-box" style="display:block;">
+            <label for="file">Choose a file (.txt, .md, .pdf, .docx)</label>
+            <input type="file" id="file" accept=".txt,.md,.pdf,.docx">
+
+            <div class="btn-row">
+                <button onclick="uploadNotes()">Upload</button>
+                <button class="secondary" onclick="useSampleNotes()">Use Sample Notes</button>
+            </div>
+
+            <p class="message" id="uploadMessage"></p>
+
+            <a href="summary.html" id="nextLink" style="display:none;">Next: Generate AI Summary &rarr;</a>
+        </div>
+
+        <div class="notice">
+            Text files are read in your browser only. PDF/DOCX files are not parsed
+            in this prototype - sample notes are used instead.
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

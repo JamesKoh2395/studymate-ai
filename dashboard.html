@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate AI - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+
+    <header>
+        <div class="brand"><img src="assets/logo.png" alt="logo"> StudyMate AI</div>
+        <nav>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="upload.html">Upload</a>
+            <a href="summary.html">Summary</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="planner.html">Planner</a>
+            <button class="secondary" onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <div class="page">
+        <h2 id="welcome">Welcome!</h2>
+        <p class="subtitle">
+            Follow the learning workflow:
+            Upload Notes &rarr; AI Summary &rarr; Quiz Generation &rarr; Study Plan
+        </p>
+
+        <div class="steps" id="steps"></div>
+
+        <div class="card-container">
+            <a class="card" href="upload.html">
+                <img src="assets/notes.png" alt="Notes">
+                <h3>Upload Notes</h3>
+                <p>Add your study material</p>
+            </a>
+            <a class="card" href="summary.html">
+                <img src="assets/summary.png" alt="Summary">
+                <h3>AI Summary</h3>
+                <p>Get key points fast</p>
+            </a>
+            <a class="card" href="quiz.html">
+                <img src="assets/quiz.png" alt="Quiz">
+                <h3>Quiz</h3>
+                <p>Test your knowledge</p>
+            </a>
+            <a class="card" href="planner.html">
+                <img src="assets/planner.png" alt="Planner">
+                <h3>Study Planner</h3>
+                <p>Plan your revision</p>
+            </a>
+        </div>
+
+        <div class="result-box" style="display:block;">
+            <h3>Prototype Feedback</h3>
+            <p>How helpful was StudyMate AI in helping you study?</p>
+            <div class="rating">
+                <button data-value="1" onclick="rate(1)">1</button>
+                <button data-value="2" onclick="rate(2)">2</button>
+                <button data-value="3" onclick="rate(3)">3</button>
+                <button data-value="4" onclick="rate(4)">4</button>
+                <button data-value="5" onclick="rate(5)">5</button>
+            </div>
+            <textarea id="feedback" style="height:80px;" placeholder="Any comments or suggestions?"></textarea>
+            <button onclick="sendFeedback()">Send Feedback</button>
+            <p class="message" id="feedbackMessage"></p>
+        </div>
+
+        <div class="notice">
+            <strong>Prototype limitations:</strong> no real LMS integration, no live AI
+            processing, sample educational data, and no production authentication.
+        </div>
+    </div>
+
+    <footer>StudyMate AI Prototype</footer>
+    <script src="js/app.js"></script>
+</body>
+</html>

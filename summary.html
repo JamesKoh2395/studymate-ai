@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate AI - AI Summary</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="summary">
+
+    <header>
+        <div class="brand"><img src="assets/logo.png" alt="logo"> StudyMate AI</div>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="upload.html">Upload</a>
+            <a href="summary.html" class="active">Summary</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="planner.html">Planner</a>
+            <button class="secondary" onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <div class="page">
+        <h2>AI Summary</h2>
+        <p class="subtitle">Step 2 of 4 - Let the AI condense your notes.</p>
+
+        <label for="notes">Study notes</label>
+        <textarea id="notes" placeholder="Paste your study notes here, or upload them first..."></textarea>
+
+        <button onclick="generateSummary()">Generate Summary</button>
+
+        <div class="result-box" id="summaryResult"></div>
+
+        <h3 style="margin-top:40px;">Ask the AI Tutor</h3>
+        <input type="text" id="question" placeholder="e.g. What is Agile?">
+        <button class="secondary" onclick="askQuestion()">Ask</button>
+
+        <div class="result-box" id="answerResult"></div>
+
+        <p style="margin-top:30px;"><a href="quiz.html">Next: Generate Quiz &rarr;</a></p>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
